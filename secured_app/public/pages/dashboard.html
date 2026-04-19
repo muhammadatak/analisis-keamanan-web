@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - CRUD Demo</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Dashboard CRUD</h1>
+      <div class="topbar-actions">
+        <span id="currentUser"></span>
+        <button id="logoutBtn" class="secondary">Logout</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Aksi Cepat</h2>
+        <div class="quick-links">
+          <a class="button-link" href="/pages/article-form.html">Tambah Artikel</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Daftar Artikel</h2>
+        <div id="articleList" class="list-grid"></div>
+      </section>
+
+      <section id="userSection" class="card">
+        <h2>Manajemen User</h2>
+        <p class="muted">Bagian ini hanya dapat digunakan oleh admin.</p>
+
+        <form id="userForm" class="form-inline">
+          <input type="text" name="username" placeholder="username baru" required />
+          <input type="password" name="password" placeholder="password" required />
+          <select name="role" required>
+            <option value="user">user</option>
+            <option value="admin">admin</option>
+          </select>
+          <button type="submit">Tambah User</button>
+        </form>
+
+        <div id="userList"></div>
+      </section>
+    </main>
+
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - CRUD Demo</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <main class="auth-container">
+      <section class="card auth-card">
+        <h1>Login</h1>
+        <p class="muted">Masuk untuk mengakses dashboard CRUD.</p>
+
+        <form id="loginForm" class="form-grid">
+          <label>
+            Username
+            <input type="text" name="username" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" required />
+          </label>
+          <button type="submit">Masuk</button>
+        </form>
+
+        <div id="message" class="message"></div>
+
+        <p class="hint">
+          Dummy akun: <strong>admin/admin123</strong> dan <strong>user1/user123</strong>
+        </p>
+      </section>
+    </main>
+
+    <script src="/js/login.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Artikel - CRUD Demo</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <main class="container single-column">
+      <section class="card">
+        <h1 id="formTitle">Tambah Artikel</h1>
+
+        <form id="articleForm" class="form-grid">
+          <label>
+            Judul
+            <input type="text" name="title" required />
+          </label>
+
+          <label>
+            Isi Posting
+            <textarea name="content" rows="6" required></textarea>
+          </label>
+
+          <label>
+            Komentar
+            <textarea name="comment" rows="3" placeholder="Komentar tambahan"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit">Simpan</button>
+            <a class="button-link secondary" href="/dashboard">Kembali ke Dashboard</a>
+          </div>
+        </form>
+
+        <div id="message" class="message"></div>
+      </section>
+
+      <section class="card">
+        <h2>Preview</h2>
+        <div id="preview"></div>
+      </section>
+    </main>
+
+    <script src="/js/article-form.js"></script>
+  </body>
+</html>
